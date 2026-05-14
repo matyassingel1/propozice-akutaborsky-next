@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[71864,["/propozice-akutaborsky-next/_next/static/chunks/0q8tgz_br4~ht.js","/propozice-akutaborsky-next/_next/static/chunks/0nfsh3p6ewevn.js"],"ViewportBoundary"]
+3:I[71864,["/propozice-akutaborsky-next/_next/static/chunks/0q8tgz_br4~ht.js","/propozice-akutaborsky-next/_next/static/chunks/0nfsh3p6ewevn.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Akumulátory – Táborský s.r.o. — komponenty pro kolejová vozidla"}],["$","meta","1",{"name":"description","content":"Trakční baterie, certifikovaná bezpečnostní skla a náhradní díly pro lokomotivy, motorové vozy a osobní vagóny. Sklady Praha a Budiměřice, expresní dodávky 24/7."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ep40pq7vK6wG91A6IbJpg"}
